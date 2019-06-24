@@ -9,3 +9,5 @@ This page explains the outcome of my Ph.D thesis Chapter 3 *from the very beginn
 * Measuring ratios 
 * Final outcome
 * Validation
+
+![](https://sd.keepcalms.com/i-w600/keep-calm-i-will-explain-everything.jpg)
